@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #eef2f5;
+    text-align: center;
+}
+
+/* header */
+h1 {
+    background-color: #003366;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* menu */
+a {
+    text-decoration: none;
+    color: white;
+    background-color: #0059b3;
+    padding: 8px 15px;
+    margin: 5px;
+    display: inline-block;
+}
+
+a:hover {
+    background-color: #00264d;
+}
+
+/* content box */
+p, ul, ol {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 5px;
+}
